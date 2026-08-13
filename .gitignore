@@ -1,0 +1,17 @@
+# Ce depot ne doit contenir QUE des recettes de build.
+# Garde-fou contre un ajout accidentel de donnees Vaultwarden.
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+config.json
+rsa_key*
+*.pem
+*.key
+*.tar
+*.tar.gz
+attachments/
+sends/
+icon_cache/
+backup/
+.DS_Store
