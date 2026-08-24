@@ -1,6 +1,6 @@
 ---
 name: Vaultwarden Custom
-version: 1.37.1
+version: 1.37.2
 slug: vaultwarden_custom
 description: Open source password management solution
 url: https://github.com/N0ciple/ha-bw-addon
